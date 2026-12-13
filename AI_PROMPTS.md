@@ -25,6 +25,8 @@ We used **Claude (Anthropic)** as a team member, as allowed by the assignment. A
 4. "is it significant?" (difference between interpolated and raw totals)
 5. "do the outages change our conclusions? how do I check that? do i check it with a new df without the flagged gap_over_1h intervals?" (outage sensitivity)
 6. "write the conclusions in a more formal and concise way" / "check our conclusions against these tables"
+7. "rewrite this code so that it gives 1 single image instead of 3"
+8. "write the code for the mean, maximum and standard deviation of daily consumption, in Spark"
 
 ## What we verified ourselves
 
