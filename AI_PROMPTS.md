@@ -11,7 +11,7 @@ We used **Claude (Anthropic)** as a team member, as allowed by the assignment. A
 | learning Spark | explanations of window functions (`lag`, `rowsBetween`, running max), `pivot`, `percentile_approx`, `applyInPandas`, lazy evaluation | understanding and writing our own code |
 | exploration (01) | code for a chart comparing the two overlapping series on 2025-10-26 (cell marked "Claude AI" in notebook 01); how to clean a non-monotonic cumulative counter | time zone checks, DST plot, running-max cleaning rule |
 | interpolation (02) | the approach for interpolating onto a 15-min grid (union of grid and readings + window with `last`/`first ignorenulls`); suggestion to validate with energy totals and an independent `numpy.interp` cross-check | interpolation design and validation |
-| tariffs (03) | debugging aggregation and join code; the outage sensitivity check; the break-even reasoning between tariffs; cells for the segmentation (heatmap, clustering, PCA) | tariff analysis and segmentation |
+| tariffs (03) | debugging aggregation and join code; the outage sensitivity check | tariff analysis and segmentation |
 | battery (04) | fixes (start full, payback guard, break-even formula, shared helper functions); the ponta-reserve rule; the daily occupancy check | battery simulation, scenarios, occupancy analysis |
 | debugging | Spark errors (unresolved columns, crashed sessions, memory/heartbeat timeouts) | fixes and Spark configuration |
 | **conclusions** | **rewriting our conclusions in a more formal and concise way** | markdown conclusions in each notebook and in the report |
